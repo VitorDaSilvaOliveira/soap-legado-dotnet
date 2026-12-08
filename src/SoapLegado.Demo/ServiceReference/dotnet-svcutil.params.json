@@ -1,0 +1,16 @@
+{
+  "providerId": "Microsoft.Tools.ServiceModel.Svcutil",
+  "version": "8.0.0",
+  "options": {
+    "inputs": [
+      "http://www.dneonline.com/calculator.asmx?WSDL"
+    ],
+    "namespaceMappings": [
+      "*, SoapLegado.Demo.Calculadora"
+    ],
+    "outputFile": "Reference.cs",
+    "sync": true,
+    "targetFramework": "net10.0",
+    "typeReuseMode": "All"
+  }
+}
